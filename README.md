@@ -60,3 +60,9 @@ python selfcheck_project.py --run
 The first command inspects the files and saved notebook. The second uses optional `nbformat` and `nbclient` for a fresh-kernel run when present. With the project dependencies, use the fresh-kernel run in VS Code and verify the saved output with the first command. The notebook calls `check_project_function` on each cleaner and on the KPI summary. It also checks keys, stage and date rules, input CSV hashes, revenue conservation, denominators and figure sources.
 
 For coursework submission or private review, archive the project folder with the notebook, modules, scripts, requirements, documentation, supplied CSVs and figures. Exclude local virtual environments and caches.
+
+## GitHub Repository
+
+The source code and project files are available on GitHub:
+
+[GitHub Repository](https://github.com/marwan189314/maven-tech-sales-analysis)
