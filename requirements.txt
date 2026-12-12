@@ -1,0 +1,7 @@
+# Versions verified in the Python 3.13 course environment.
+ipykernel==7.4.0
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==2.2.3
+scipy==1.18.1
+seaborn==0.13.2
